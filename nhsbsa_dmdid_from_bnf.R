@@ -4,10 +4,7 @@ gc()
 library(readxl)
 library(data.table)
 
-root <- file.path(
-  "J:/cprd dementia/cprd projects/oxcprd_001b - cprd alcohol related dementia (case control)",
-  "codelist_tools/aurum/dmdcodes"
-)
+root <- file.path(getwd(), "aurum", "dmdcodes")
 
 path <- file.path(
   root,
